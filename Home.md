@@ -27,4 +27,4 @@ That's it!!!
 Once the first time setup is done from the next time you will be prompted to enter MASTER PASSWORD to proceed, if you have entered incorrect password the program will close.
 
 * The MASTER PASSWORD & key to encrypt and decrypt password will be stored in other directory (I will not mention in the Wiki, you are free to look the code for location)
-* Also the MASTER PASSWORD is encrypted so you really will not know what is your password unless you have note it down.
+* Also the MASTER PASSWORD is encrypted so you really will not know what is your password unless you have noted it down.
