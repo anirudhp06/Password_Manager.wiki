@@ -21,7 +21,7 @@ That's it!!!
 6. After you have set up MASTER PASSWORD the program will now allow you to store the passwords.
 7. You can observe a `.txt` file being created in location where `password_manager_v1.0.pyc` is located.
 8. The `.txt` file will contain your <account_name>/'password',password will obviously be encrypted so all you can see is long string of characters
-> REMEMBER: Do not edit or mess with `.txt` file, editing the `.txt` file will directly affect your passwords and they might be recoverable.
+> REMEMBER: Do not edit or mess with `.txt` file, editing the `.txt` file will directly affect your passwords and they might not be recoverable.
 
 ***
 Once the first time setup is done from the next time you will be prompted to enter MASTER PASSWORD to proceed, if you have entered incorrect password the program will close.
